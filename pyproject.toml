@@ -1,19 +1,34 @@
 [build-system]
-requires = ["setuptools>=68.0", "wheel"]
+requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "evaloheval"
 version = "0.1.0"
 description = "Minimal research-grade evaluation library for ML outputs"
+readme = "README.md"
 requires-python = ">=3.9"
+
+authors = [
+    { name = "Abdulloh" }
+]
+
+license = { file = "LICENSE" }
+
 dependencies = [
     "numpy>=1.24",
     "scipy>=1.10",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=7.0"]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/abdullohndm/evaloheval"
+Repository = "https://github.com/abdullohndm/evaloheval"
+Issues = "https://github.com/abdullohndm/evaloheval/issues"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
